@@ -1,0 +1,71 @@
+<svg version="1.1"
+     xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 218 149"
+     xml:space="preserve">
+
+  <!-- Outer abstract frame -->
+  <path d="
+    M36 30
+    Q36 16 50 16
+    H168
+    Q182 16 182 30
+    V58
+    Q182 64 176 64
+    Q170 64 170 58
+    V34
+    Q170 28 164 28
+    H54
+    Q48 28 48 34
+    V115
+    Q48 121 54 121
+    H164
+    Q170 121 170 115
+    V92
+    Q170 86 176 86
+    Q182 86 182 92
+    V119
+    Q182 133 168 133
+    H50
+    Q36 133 36 119
+    Z"
+    fill="none"
+    stroke="#000"
+    stroke-width="6"
+    stroke-linejoin="round"/>
+
+  <!-- Left signal arc -->
+  <path d="M78 75
+           C64 61 64 89 78 75"
+        fill="none"
+        stroke="#000"
+        stroke-width="6"
+        stroke-linecap="round"/>
+
+  <!-- Right signal arc -->
+  <path d="M140 75
+           C154 61 154 89 140 75"
+        fill="none"
+        stroke="#000"
+        stroke-width="6"
+        stroke-linecap="round"/>
+
+  <!-- Center spark -->
+  <path d="
+    M109 54
+    L116 70
+    L132 75
+    L116 80
+    L109 96
+    L102 80
+    L86 75
+    L102 70
+    Z"
+    fill="#000"/>
+
+  <!-- Base line -->
+  <path d="M82 114 H136"
+        stroke="#000"
+        stroke-width="6"
+        stroke-linecap="round"/>
+
+</svg>
